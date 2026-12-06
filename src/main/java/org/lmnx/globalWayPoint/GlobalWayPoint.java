@@ -99,4 +99,3 @@ public final class GlobalWayPoint extends JavaPlugin implements Listener {
         if (backend != null) backend.close();
     }
 }
-

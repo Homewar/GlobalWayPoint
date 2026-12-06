@@ -1,7 +1,7 @@
 name: GlobalWayPoint
 version: '${version}'
 main: org.lmnx.globalWayPoint.GlobalWayPoint
-api-version: '26.2'
+api-version: '26.3'
 load: POSTWORLD
 commands:
   gwp:
@@ -20,4 +20,3 @@ permissions:
     default: op
   globalwaypoint.reload:
     default: op
-
