@@ -1,0 +1,21 @@
+# Gradle and compiler output
+/.gradle/
+/build/
+/bin/
+/out/
+
+# Local Paper server data
+/run/
+
+# IDE settings
+/.idea/
+*.iml
+/.vscode/
+/.settings/
+/.project
+/.classpath
+
+# JVM crash reports
+hs_err_pid*.log
+replay_pid*.log
+*.hprof
