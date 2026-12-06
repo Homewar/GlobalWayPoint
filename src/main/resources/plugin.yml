@@ -20,4 +20,3 @@ permissions:
     default: op
   globalwaypoint.reload:
     default: op
-
