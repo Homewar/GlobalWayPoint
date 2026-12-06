@@ -1,0 +1,23 @@
+name: GlobalWayPoint
+version: '1.0.0'
+main: org.lmnx.globalWayPoint.GlobalWayPoint
+api-version: '26.2'
+load: POSTWORLD
+commands:
+  gwp:
+    description: Manage server waypoints
+    usage: /gwp <add|remove|rename|move|color|list|info|reload>
+permissions:
+  globalwaypoint.view:
+    default: true
+  globalwaypoint.create:
+    default: op
+  globalwaypoint.edit:
+    default: op
+  globalwaypoint.delete:
+    default: op
+  globalwaypoint.manage:
+    default: op
+  globalwaypoint.reload:
+    default: op
+

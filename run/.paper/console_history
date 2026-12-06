@@ -1,0 +1,30 @@
+1796546978672:op Player0
+1796547243034:stop
+1796547944852:execute in minecraft:the_nether run tp Player0 0 100 0
+1796548108913:minecraft:execute in minecraft:the_nether run minecraft:teleport VanillaGuest 0 100 0
+1796548114389:minecraft:execute as VanillaGuest at @s if dimension minecraft:the_nether run say GWP_DIMENSION_PROBE
+1796548125495:stop
+1796548191930:minecraft:execute in minecraft:the_nether run minecraft:teleport Player0 0 220 0
+1796548334400:gwp rename 30b137f3-6b0d-4b3f-8c56-2d6c6c571564 "Integration cbcbcab1 edited"
+1796548336199:gwp reload
+1796560789471:gwp rename 3b3c850f-b86d-4b2a-a143-98e3274211e9 "Integration 54905775 edited"
+1796560791257:gwp reload
+1796560841292:gwp rename c8bdb01d-4249-42fe-b29b-2b8ecaab0483 "Integration fb6fcc44 edited"
+1796560843084:gwp reload
+1796560875564:gwp rename 2aa59e15-0d93-4550-8c72-c776c2ae22b3 "Integration 25c866a8 edited"
+1796560877389:gwp reload
+1796560879218:gwp remove b81a9083-7a4e-4687-ab89-d204f3c19ad4
+1796560881044:deop Player0
+1796560911760:op Player0
+1796560932082:gamemode creative Player0
+1796560933195:minecraft:execute in minecraft:the_nether run minecraft:teleport Player0 0 100 0
+1796560968906:gwp rename 30c5b2d2-da0f-48b3-882c-bdbbaf0e550d "Integration 8ac5c2a7 edited"
+1796560970731:gwp reload
+1796560972534:gwp remove e40d97e4-805a-41a3-aec1-78610cbea571
+1796560974357:deop Player0
+1796561000644:op Player0
+1796561018973:gwp rename 1332e9b5-c110-4d66-b642-59e44ea7ac06 "Integration c214c6b5 edited"
+1796561020796:gwp reload
+1796561022595:gwp remove ddf73c35-30c1-4c8e-a7e7-a2360b8eca63
+1796561024418:deop Player0
+1796561086058:stop
