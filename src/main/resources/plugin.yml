@@ -1,7 +1,7 @@
 name: GlobalWayPoint
 version: '${version}'
 main: org.lmnx.globalWayPoint.GlobalWayPoint
-api-version: '26.3'
+api-version: '26.2'
 load: POSTWORLD
 commands:
   gwp:
